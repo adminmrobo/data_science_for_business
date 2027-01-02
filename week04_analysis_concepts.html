@@ -437,7 +437,7 @@ button.bld-lb{cursor:pointer;font-family:inherit}
 
 
 <link rel="alternate" hreflang="ko" href="week04_analysis_concepts.html"><link rel="alternate" hreflang="en" href="week04_analysis_concepts.en.html"><link rel="alternate" hreflang="zh-CN" href="week04_analysis_concepts.zh.html"><link rel="alternate" hreflang="ja" href="week04_analysis_concepts.ja.html"><link rel="alternate" hreflang="uz" href="week04_analysis_concepts.uz.html"><link rel="alternate" hreflang="ru" href="week04_analysis_concepts.ru.html"><link rel="alternate" hreflang="vi" href="week04_analysis_concepts.vi.html"><link rel="alternate" hreflang="x-default" href="week04_analysis_concepts.html">
-</head>
+<style>/* cast-fold */.castfold{display:block;margin:12px 0 18px;padding:0;border:1px solid var(--rule,#d5d8e2);border-radius:14px;background:var(--panel,transparent)}.castfold>summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0;padding:10px 16px;min-height:44px;cursor:pointer;list-style:none;font-size:16px;font-weight:700;color:inherit;background:none;border:0}.castfold>summary::-webkit-details-marker{display:none}.castfold>summary::before,.castfold>summary::after{content:none!important}.castfold>summary:focus-visible{outline:3px solid var(--info,#2f6fde);outline-offset:2px;border-radius:14px}.castfold .cf-faces{display:inline-flex;gap:2px}.castfold .cf-faces:empty{display:none}.castfold .cf-faces img{width:36px!important;height:36px!important;min-width:0;max-width:none;object-fit:contain;margin:0!important;padding:0;border:0;border-radius:0;background:none;transform:none;animation:none;position:static}.castfold .cf-arrow{margin-left:auto;transition:transform .15s}.castfold[open] .cf-arrow{transform:rotate(180deg)}.castfold .cf-hide,.castfold[open] .cf-show{display:none}.castfold[open] .cf-hide{display:inline}.castfold>.cf-body{padding:4px 16px 16px}@media (prefers-reduced-motion:reduce){.castfold .cf-arrow{transition:none}}</style></head>
 <body>
 <div id="prog"></div>
 <div id="tip" role="tooltip"></div>
@@ -499,12 +499,12 @@ button.bld-lb{cursor:pointer;font-family:inherit}
 
 <section class="level" id="cast"><div class="wrap stack">
   <h2>등장인물과 이 페이지 사용법</h2>
-  <div class="cast">
+  <!-- cast-fold --><details class="castfold"><summary><span class="cf-faces" aria-hidden="true"><img data-who="doc" data-mood="front" data-img="doc_front" alt="" aria-hidden="true"><img data-who="asst" data-mood="smile" data-img="asst_smile" alt="" aria-hidden="true"><img data-who="fly" data-mood="clip" data-img="fly_clip" alt="" aria-hidden="true"><img data-who="robo" data-mood="smile" data-img="robo_smile" alt="" aria-hidden="true"></span><span class="cf-show">등장인물 소개 보기</span><span class="cf-hide">등장인물 소개 접기</span><span class="cf-arrow" aria-hidden="true">▾</span></summary><div class="cf-body"><div class="cast">
     <div><img data-who="doc" data-mood="front" data-img="doc_front" alt="" aria-hidden="true"><b style="color:var(--c-doc)">박사</b><p class="muted">해설과 판정. 판정은 계산한 숫자대로 내립니다.</p></div>
     <div><img data-who="asst" data-mood="smile" data-img="asst_smile" alt="" aria-hidden="true"><b style="color:var(--c-asst)">조수(하루)</b><p class="muted">실험을 돌리고 숫자를 발표합니다.</p></div>
     <div><img data-who="fly" data-mood="clip" data-img="fly_clip" alt="" aria-hidden="true"><b style="color:var(--c-fly)">초파리 연구원</b><p class="muted">의심하는 쪽. 설명할 수 있는 규칙을 고릅니다.</p></div>
     <div><img data-who="robo" data-mood="smile" data-img="robo_smile" alt="" aria-hidden="true"><b style="color:var(--c-robo)">주판봇</b><p class="muted">확신하는 쪽. 데이터로 배우는 모델에 겁니다.</p></div>
-  </div>
+  </div></div></details><!-- /cast-fold -->
   <p class="lead">노란 점선 밑줄 낱말에 손가락이나 마우스를 올리면 뜻이 나옵니다. 숫자 옆 <sup>[n]</sup>은 바닥글 출처 번호입니다. 대출·장바구니 데이터는 설명을 위해 만든 연습용 예시입니다. 실제 금융 기관의 심사 기준이 아닙니다. 이 페이지는 교육용이며 금융·투자 자문이 아닙니다.</p>
 </div></section>
 
@@ -1434,5 +1434,5 @@ LAB.boot({GL:GL,CORE:CORE,QZ:QZ,kgPath:["concept/analysis-tools","limitation/who
 })();
 
 </script>
-</body>
+<script>/* cast-fold */(function(){var d=document.querySelector('details.castfold');if(!d)return;function hit(h){if(!h||h.charAt(0)!=='#'||h.length<2)return;var t=document.getElementById(decodeURIComponent(h.slice(1)));if(!t)return;var s=d.closest('section')||d.parentNode;if(t===s||d.contains(t)||(s.contains(t)&&(t.contains(d)||/^H[1-6]$/.test(t.tagName))))d.open=true;}document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href]'):null;if(a)hit(a.getAttribute('href'));});window.addEventListener('hashchange',function(){hit(location.hash);});hit(location.hash);var f=d.querySelector('.cf-faces');function fill(){if(f.children.length)return;var n=0;Array.prototype.forEach.call(d.querySelectorAll('.cf-body img'),function(i){if(n>5)return;var u=i.currentSrc||i.src;if(!u)return;if(i.closest('[hidden],.hiddencast,.hiddenrow,.secret,.xroster,.xrole'))return;var c=new Image();c.alt='';c.src=u;f.appendChild(c);n++;});}if(document.readyState==='complete')setTimeout(fill,300);else window.addEventListener('load',function(){setTimeout(fill,300);});})();</script></body>
 </html>
